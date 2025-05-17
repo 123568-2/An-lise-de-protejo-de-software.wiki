@@ -53,3 +53,48 @@ A arquitetura do sistema deve permitir expansão para novas escolas, regiões ou
 6,Compatibilidade
 O Sigeduca deve funcionar nos principais navegadores (Chrome, Firefox, Edge) e estar acessível via desktop e dispositivos móveis.
 
+
+Organograma de Negócio do Sistema Sigeduca
+
+1.	Gestão Geral
+	Administrador do Sistema ( 1) 
+	Definir perfis de usuário e permissões
+	Gerenciar integrações com outros sistemas
+	Monitorar disponibilidade e desempenho
+	Supervisionar atualizações e manutenção
+
+2.	Desenvolvimento e Manutenção
+	Equipe de TI/Desenvolvimento
+	Implementar melhorias na interface
+	Garantir segurança e criptografia
+	Realizar atualizações
+	Gerenciar escalabilidade
+
+3.	Operações e Suporte
+	Equipe de Suporte Técnico
+	Auxiliar usuários
+	Treinar secretários, professores e gestores
+	Gerenciar registros de matrícula
+	Apoiar na geração de relatórios
+
+4.	Usuários Finais
+	Secretários e Funcionários Administrativos
+	Registrar matrículas/rematrículas
+	Acessar informações centralizadas
+	Professores
+	Consultar histórico escolar detalhado
+	Gestores Educacionais
+	Gerar relatórios
+	Analisar dados
+	Gestores de Sistema
+	Controlar acessos
+	Garantir integração com outros sistemas
+
+5.	Segurança e Compliance
+	Especialistas em Segurança da Informação
+	Implementar criptografia
+	Garantir privacidade e proteção de dados
+
+
+
+
