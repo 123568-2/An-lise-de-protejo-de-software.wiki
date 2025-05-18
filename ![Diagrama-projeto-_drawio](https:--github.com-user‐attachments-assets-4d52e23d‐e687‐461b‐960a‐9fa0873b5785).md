@@ -1,1 +1,0 @@
-![Diagrama projeto _drawio
